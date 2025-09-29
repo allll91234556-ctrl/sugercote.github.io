@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Latvia Volunteer Finder - Advanced</title>
+
+  <!-- Leaflet CSS -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet/dist/leaflet.css"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Latvia Volunteer Finder</h1>
+  </header>
+
+  <section class="search-panel">
+    <input
+      type="text"
+      id="cityInput"
+      placeholder="Enter your city or town in Latvia"
+      list="latviaCities"
+    />
+    <datalist id="latviaCities">
+      <!-- Filled dynamically by JS -->
+    </datalist>
+
+    <select id="interestSelect">
+      <option value="">All Interests</option>
+      <option value="environment">Environment</option>
+      <option value="education">Education</option>
+      <option value="elderly">Elderly Care</option>
+      <option value="animals">Animal Welfare</option>
+    </select>
+
+    <button id="searchBtn">Search</button>
+    <button id="locateBtn" title="Find opportunities near me">📍 Use My Location</button>
+  </section>
+
+  <section id="map" aria-label="Map showing volunteer opportunities"></section>
+
+  <section id="results">
+    <h2>Volunteer Opportunities</h2>
+    <div id="opportunityList"></div>
+  </section>
+
+  <!-- Modal -->
+  <div id="modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-content">
+      <button id="modalClose" aria-label="Close modal">&times;</button>
+      <h3 id="modalTitle"></h3>
+      <p id="modalDescription"></p>
+      <a id="modalLink" href="#" target="_blank" rel="noopener noreferrer">Learn More</a>
+      <button id="favoriteBtn">Add to Favorites</button>
+    </div>
+  </div>
+
+  <section id="favoritesSection">
+    <h2>My Favorites</h2>
+    <div id="favoritesList">No favorites yet.</div>
+  </section>
+
+  <!-- Leaflet JS -->
+  <script
+    src="https://unpkg.com/leaflet/dist/leaflet.js"
+  ></script>
+
+  <script src="app.js"></script>
+</body>
+</html>

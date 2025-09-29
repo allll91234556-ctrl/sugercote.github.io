@@ -1,0 +1,167 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0 15px 50px;
+  background-color: #e7f0f3;
+  color: #333;
+}
+
+header {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.search-panel {
+  max-width: 700px;
+  margin: 0 auto 15px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.search-panel input,
+.search-panel select,
+.search-panel button {
+  padding: 10px;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: 1px solid #aaa;
+}
+
+#locateBtn {
+  cursor: pointer;
+  background-color: #007a5a;
+  color: white;
+  border: none;
+  transition: background-color 0.3s ease;
+}
+
+#locateBtn:hover {
+  background-color: #005f43;
+}
+
+#searchBtn {
+  background-color: #005f99;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+#searchBtn:hover {
+  background-color: #003f66;
+}
+
+#map {
+  height: 400px;
+  max-width: 900px;
+  margin: 0 auto 20px;
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+#results, #favoritesSection {
+  max-width: 900px;
+  margin: 0 auto 20px;
+}
+
+#opportunityList, #favoritesList {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.opportunity-item {
+  background: white;
+  padding: 15px 20px;
+  border-radius: 8px;
+  border-left: 6px solid #007a5a;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.opportunity-item:hover {
+  background-color: #f0f8f8;
+}
+
+.opportunity-item h3 {
+  margin: 0 0 6px;
+}
+
+.opportunity-item small {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.opportunity-distance {
+  font-weight: bold;
+  color: #007a5a;
+  margin-top: 5px;
+}
+
+/* Modal styles */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal.hidden {
+  display: none;
+}
+
+.modal-content {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 450px;
+  position: relative;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+  text-align: center;
+}
+
+#modalClose {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  background: none;
+  border: none;
+  font-size: 1.7rem;
+  cursor: pointer;
+}
+
+#favoriteBtn {
+  background-color: #007a5a;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+#favoriteBtn:hover {
+  background-color: #005f43;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .search-panel {
+    flex-direction: column;
+  }
+}
